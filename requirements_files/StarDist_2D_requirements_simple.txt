@@ -24,4 +24,5 @@ tqdm==4.67.3
 wget==3.2
 zarr==3.4.0
 bioimageio.core==0.5.11
+importlib-metadata==10.1.0
 tf-keras==2.20.0
